@@ -2,6 +2,15 @@
   "name": "dsh-douyin-video-download",
   "version": "1.0.0",
   "description": "抖音视频链接下载：把抖音分享链接或分享文案里的公开视频、图文作品保存到桌面。",
+  "homepage": "https://github.com/newtyoungyz/dsh-douyin-video-download#readme",
+  "bugs": {
+    "url": "https://github.com/newtyoungyz/dsh-douyin-video-download/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/newtyoungyz/dsh-douyin-video-download.git"
+  },
+  "icon": "./icon.svg",
   "keywords": [
     "dsh",
     "dsh-plugin",

@@ -9,19 +9,19 @@ DeepSeek Harness（DSH）插件：把抖音分享链接、整段分享文案或�
 
 ## 安装
 
-从 npm 安装：
+从 GitHub 安装：
+
+```sh
+dsh plugin --profile desktop add github:newtyoungyz/dsh-douyin-video-download
+```
+
+npm 包（发布后可用）：
 
 ```sh
 dsh plugin --profile desktop add dsh-douyin-video-download
 ```
 
-从 GitHub 安装（发布仓库之后）：
-
-```sh
-dsh plugin --profile desktop add github:<owner>/dsh-douyin-video-download
-```
-
-也可以在 DSH Desktop 的 **插件** 页面里安装 npm 包 `dsh-douyin-video-download`。
+也可以在 DSH Desktop 的 **插件** 页面里安装。
 
 ## 使用
 
