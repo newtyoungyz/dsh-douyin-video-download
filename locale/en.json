@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Douyin video download",
+    "description": "Save a public Douyin video or photo post from a share link or share text to this computer, by default on the desktop: videos are usually 1080p MP4 without a watermark, and photo posts save the original images. Once installed, ask the assistant to download a Douyin link to the desktop and it calls the douyin_video_download tool; a custom output folder can also be requested. Supports v.douyin.com short links, www.douyin.com/video/... links, iesdouyin share links, and complete share text. Public works only; private, deleted, or login-gated works fail. An author's disabled download permission does not block this tool, which bypasses the platform and author download setting: use it only for personal archive or study, do not redistribute or use commercially, and expect it to break when Douyin changes its interfaces."
+  }
+}
